@@ -1,8 +1,5 @@
 # Alice Grosselle
 
-**Data Science M.Sc. Student @ University of Padua | B.Sc. in Statistics for Economics & Business**  
-[LinkedIn](https://www.linkedin.com/in/https://www.linkedin.com/in/alice-grosselle/) • [alice.grosselle@gmail.com](mailto:alice.grosselle@gmail.com)
-
 ---
 
 I am a Data Science Master’s student at the University of Padua with a B.Sc. in Statistics for Economics and Business. 
