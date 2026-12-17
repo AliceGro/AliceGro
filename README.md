@@ -1,3 +1,10 @@
+# Alice Grosselle
+
+**Data Science M.Sc. Student @ University of Padua | B.Sc. in Statistics for Economics & Business**  
+[LinkedIn](https://www.linkedin.com/in/https://www.linkedin.com/in/alice-grosselle/) • [alice.grosselle@gmail.com](mailto:alice.grosselle@gmail.com)
+
+---
+
 I am a Data Science Master’s student at the University of Padua with a B.Sc. in Statistics for Economics and Business. 
 My academic background bridges data-driven decision-making, statistical modeling, and modern computational methods to help businesses optimize performance, forecast demand, and drive strategic growth. 
 Having analyzed real-world sales and product data, I work at the intersection of business strategy and predictive analytics, applying machine learning and time series forecasting to commercial, planning, and consumer-focused challenges. 
